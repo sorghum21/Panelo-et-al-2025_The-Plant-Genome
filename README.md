@@ -1,1 +1,1 @@
-# Panelo-et-al-2025_The-Plant-Genome
+Phenotypic data associated with Panelo et al., 2025 The Plant Genome "Crop growth model-enabled genetic mapping of biomass accumulation dynamics in photoperiod-sensitive sorghum" doi: https://doi.org/10.1002/tpg2.70111
